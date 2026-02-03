@@ -8,4 +8,4 @@ if ($objCon->connect_errno) {
 } else {
     echo "success";
 }
-?>
+?> 

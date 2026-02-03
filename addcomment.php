@@ -16,4 +16,4 @@ echo "<a href='viewguestbook.php'>View guestbook</a>";
 else {
 echo "ERROR";
 }
-?>
+?> 

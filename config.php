@@ -5,4 +5,4 @@ define('username', 'root');
 define('password', '');
 define('dbname', 'myhotel_0376');
 $objCon = mysqli_connect(servername, username,password,dbname);
-?>
+?> 
